@@ -1,0 +1,36 @@
+# Secrets / env
+.env
+
+# Editors / OS
+.DS_Store
+.vscode/
+.cursor/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments (moved to local/ but ignore anyway)
+local/
+youtube_analyzer_env/
+youtube_analyzer_env_old_py39/
+
+# Logs
+logs/
+*.log
+
+# Data / generated artifacts
+data/
+downloads/
+downloads
+reports/
+test_results/
+
+# Model weights / ML artifacts
+models/
+*.pt
+
+# Local-only tilde dir
+/~/
+

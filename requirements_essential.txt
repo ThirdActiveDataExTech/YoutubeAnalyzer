@@ -1,0 +1,15 @@
+# 필수 패키지만 (빠른 시작용)
+streamlit>=1.28.1
+python-dotenv>=1.0.0
+openai>=1.3.7
+
+# YouTube 다운로드
+yt-dlp>=2024.10.0
+
+# 오디오 처리 (필요시에만)
+openai-whisper>=20231117
+
+# 기타 필수
+numpy>=1.24.3
+Pillow>=10.1.0
+
